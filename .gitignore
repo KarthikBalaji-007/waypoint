@@ -1,0 +1,27 @@
+# Environment and secrets
+.env
+*.env.local
+
+# Database files
+*.db
+data/waypoint.db
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Research & Internal Testing
+R&D/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
